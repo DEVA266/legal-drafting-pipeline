@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "legal-drafting-pipeline"
+version = "0.1.0"
+description = "Retrieval-based legal drafting pipeline from raw case facts to court-ready .docx"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0.0",
+    "groq>=0.11.0",
+    "python-docx>=1.1.0",
+    "pypdf>=4.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+generate = "drafting_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

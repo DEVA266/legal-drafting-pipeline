@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets / environment files
+.env
+env
+*.env
+
+# Generated outputs
+out/
+*.docx
+*.pdf
