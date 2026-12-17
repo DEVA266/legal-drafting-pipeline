@@ -1,88 +1,58 @@
-# Retrieval-Based Legal Drafting Pipeline
+# ReflexLaw drafting research
 
-A standalone CLI pipeline that converts raw, unstructured case facts (`facts.txt`) into court-ready `.docx` legal drafts (with optional PDF export) using **retrieval-based drafting** over the Task 1 corpus and skeletons.
+[Download the nine synthetic examples](ReflexLaw-drafts.zip) in Word and PDF with their inputs and retrieval traces. These unsigned examples use saved drafts in offline mode.
 
-Unlike fixed-template fill-in systems, this pipeline extracts structured facts, retrieves the closest matching sample sections from the Task 1 corpus for each section of the target skeleton, and adapts the retrieved legal prose strictly to the input facts.
-
----
-
-## Pipeline Architecture
-
-1. **Structured Fact Extraction (`src/drafting_pipeline/fact_extractor.py`)**
-   Parses raw plain-text case facts into structured JSON (parties, dates, INR amounts, cheque/bank details, FIR/offence details, contractual/tenancy facts, jurisdiction, and relief sought) without inventing any missing facts.
-2. **Section-by-Section Corpus Retrieval (`src/drafting_pipeline/corpus_retriever.py`)**
-   Indexes the Task 1 corpus (`corpus/PDF-sources/` and `corpus/sources-json/`) and uses BM25 lexical similarity with document-type/subtype affinity to retrieve the closest matching sample sections for every section in the target skeleton (`skeletons/`).
-3. **Grounded LLM Section Adaptation (`src/drafting_pipeline/section_adapter.py`)**
-   Adapts each retrieved sample section to the extracted facts in exact skeleton order. Missing registry/procedural fields (e.g., Case No., Advocate Name) are rendered as explicit `[PLACEHOLDER]` markers rather than fabricated values, and a deterministic numeric grounding check flags any ungrounded numbers.
-4. **Court-Ready `.docx` Export (`src/drafting_pipeline/docx_exporter.py`)**
-   Renders the ordered sections into a formatted `.docx` pleading (1-inch margins, Times New Roman 12pt, 1.5 line spacing, centered court/document headers, justified body paragraphs, section headings, and page-numbered footers). Optional PDF export is supported via LibreOffice (`--pdf`).
-
----
-
-## Supported Document Types
-
-- `legal_notice` — Auto-selects the matching `skeletons/legal-notice/` subtype (e.g., `breach_of_contract`, `money_recovery`, `tenant_eviction`, `salary_non_payment`, `cheque_bounce`, `property_dispute`, `consumer_complaint`, `defamation`, or `general`) or accepts `--subtype`.
-- `sec138` — Section 138 r/w 142 Negotiable Instruments Act, 1881 complaint (`skeletons/sec-138-ni-act-complaint/`).
-- `bail` — Regular Bail Application under BNSS / CrPC (`skeletons/regular-bail-application/`).
-
----
+Generate a legal notice, Section 138 complaint or regular bail application from plain text. Use only public or synthetic materials. The live command sends facts and sample excerpts to configured providers. Keep all client data out of this research project.
 
 ## Setup
 
+Use Python 3.10+ from the repository root. LibreOffice is optional for PDF conversion.
+
 ```bash
-# 1. Create and activate a virtual environment
 python3 -m venv .venv
 source .venv/bin/activate
-
-# 2. Install the package and CLI entrypoint
-pip install -e .
+python -m pip install -e '.[test]'
+python -m pytest -q
 ```
 
-### API Key Configuration
+For live generation set GROQ_API_KEY or GEMINI_API_KEY in a local .env file. The CLI defaults to Gemini if configured and can fall back to the other configured provider. Use --provider groq or --provider gemini to select the first provider and --model to override its model. Set only one key if you want to restrict calls to one provider.
 
-Create a `.env` (or `env`) file in the project root with at least one LLM provider key:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key_here
-GROQ_API_KEY=your_groq_api_key_here
-```
-
-- **Default provider:** `gemini` (`gemini-2.5-flash`), with automatic fallback to `groq` (`qwen/qwen3.8-27b` / `openai/gpt-oss-120b` / `allam-2-7b`) if unavailable.
-- You can also force a provider via `--provider gemini` or `--provider groq`.
-
----
-
-## Usage
+## Generate from new facts
 
 ```bash
-generate --type <legal_notice|sec138|bail> --facts facts.txt --out draft.docx
+generate --type legal_notice --facts facts.txt --out draft.docx
+generate --type sec138 --facts examples/sec138_2/facts.txt --out out/company.docx --trace
+generate --type bail --facts examples/bail_3/facts.txt --out out/parity.docx --trace --pdf
 ```
 
-### Examples
+Legal notices support --subtype, for example tenant_eviction or breach_of_contract. The default is inferred. For complaints include the collection branch, debt, each cheque and return memo, service evidence, payment status and filing date. For regular bail include custody, prior applications, antecedents, grounds and actual undertakings. Missing details may appear as bracketed review prompts. Resolve them before use.
+
+## Reproduce the nine examples offline
+
+The examples contain separately authored drafts and case summaries tied to their exact input by SHA-256. The **reviewed** path re-runs retrieval, validation and Word export with that saved text. It does not call a provider. Its trace records current retrieval candidates. It cannot draft a new case. The **live** path above performs extraction and adaptation from scratch.
 
 ```bash
-# Legal Notice
-generate --type legal_notice --facts facts/legal_notice_1.txt --out out/legal_notice_1.docx
-
-# Section 138 NI Act Complaint
-generate --type sec138 --facts facts/facts_sec138_1.txt --out out/sec138_1.docx
-
-# Regular Bail Application (with trace JSON + optional PDF)
-generate --type bail --facts facts/facts_bail_1.txt --out out/bail_1.docx --trace --pdf
+for kind in legal_notice sec138 bail
+do
+  for i in 1 2 3
+  do
+    case_dir="examples/${kind}_${i}"
+    generate --type "$kind" --facts "$case_dir/facts.txt" --reviewed "$case_dir/reviewed.json" --out "out/${kind}_${i}.docx" --trace || exit 1
+  done
+done
 ```
 
-### Optional Flags
+Each example input labels supplemental synthetic instructions. The original pre-arrest bail scenario is retained as tests/fixtures/anticipatory.txt. The replacement is a separate fictional Madurai case.
 
-- `--subtype <name>` — Override `legal_notice` skeleton subtype.
-- `--provider <gemini|groq>` — Select LLM provider.
-- `--model <model_id>` — Override default model for the chosen provider.
-- `--pdf` — Also export `.pdf` alongside `.docx` (requires LibreOffice `soffice`).
-- `--trace` — Write a `.trace.json` file containing extracted facts, retrieved corpus chunks/scores, and grounding checks.
+## How drafting works
 
----
+1. Extract structured facts, choose the Task 1 skeleton, and preserve its section order.
+2. Rank sample passages with BM25 and fact overlap. Notices use matching and general Task 1 PDF passages. Complaint and bail examples use section IDs and original paraphrases in corpus/sections.json based on the formats identified by ni138_01, ni138_03, rba_01 and rba_03. These are adaptations, not source quotations. Source records are in corpus/sources-json. A directly uploaded tenant PDF lacks a public URL.
+3. In live mode the model drafts up to four sections per call. A separate model pass checks claims and mandatory averments. Required empty sections and detected unsupported numeric values block export. A failed run does not replace a previous draft.
+4. Export A4 DOCX with numbered paragraphs, page fields, prayer and verification where applicable. Use --trace for JSON containing facts, section text, source references and scores.
 
-## Running Tests
+## Review limits
 
-```bash
-.venv/bin/pytest -v
-```
+The checks cannot prove factual truth, correct attribution, legal sufficiency, timing or local filing compliance. A date appearing in the wrong role can pass numeric checks. The model can miss issues or reject valid text. Review all names, figures, court details, limitation, annexures, signatures and procedural requirements. The examples are unsigned research drafts. The complaint with two service dates explicitly uses the later date for its calculation. Confirm the operative date independently. Interest in the contract notice is the amount claimed in the input, not a recalculation.
+
+The project exports the main document. Supporting exhibits, executed affidavits and authority documents require separate preparation.

@@ -1,0 +1,56 @@
+{
+  "type": "sec138",
+  "sha256": "010ca60221b99dbdd5303bf82c02c8a6c8d505ed5d9be8fe03cec79bc69677e2",
+  "facts": {
+    "parties": [
+      "M/s Shakti Precision Components Pvt. Ltd., Plot No. 88, SIDCO Industrial Estate, Ambattur, Chennai - 600098, through S. Balaji",
+      "1. M/s Orion Auto Ancillaries Pvt. Ltd., No. 24, GST Road, Guindy, Chennai - 600032\n2. Rohit Deshmukh, Managing Director\n3. Sneha Deshmukh, Whole-Time Director\nBoth at Villa 12, Palm Meadows, ECR, Neelankarai, Chennai - 600115"
+    ],
+    "doc_subtype": null,
+    "dates": [
+      "05.01.2026",
+      "14.08.2025",
+      "19.09.2025",
+      "11.10.2025",
+      "10.12.2025",
+      "15.12.2025",
+      "18.12.2025",
+      "20.12.2025",
+      "06.01.2026",
+      "08.01.2026",
+      "21.01.2026",
+      "23.01.2026",
+      "05.02.2026",
+      "24.01.2026"
+    ],
+    "amounts": [
+      "Rs. 12,40,000",
+      "Rs. 5,00,000",
+      "Rs. 10,00,000"
+    ],
+    "cheques": [
+      "001472",
+      "001473"
+    ],
+    "collection_branch": "State Bank of India, Ambattur Industrial Estate Branch, Chennai",
+    "court": "Fast Track Court (Magisterial Level), Ambattur, Tiruvallur District",
+    "filing_date": "05.02.2026"
+  },
+  "sections": {
+    "court_and_case_header": "IN THE COURT OF THE FAST TRACK COURT (MAGISTERIAL LEVEL), AMBATTUR, TIRUVALLUR DISTRICT\nCriminal complaint No. ______ of 2026",
+    "memo_of_parties": "M/s Shakti Precision Components Pvt. Ltd., Plot No. 88, SIDCO Industrial Estate, Ambattur, Chennai - 600098, through S. Balaji   … Complainant\nVersus\n1. M/s Orion Auto Ancillaries Pvt. Ltd., No. 24, GST Road, Guindy, Chennai - 600032\n2. Rohit Deshmukh, Managing Director\n3. Sneha Deshmukh, Whole-Time Director\nBoth at Villa 12, Palm Meadows, ECR, Neelankarai, Chennai - 600115   … Accused",
+    "complaint_heading_and_opening": "COMPLAINT UNDER SECTION 138 READ WITH SECTIONS 141 AND 142 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881\nThe complainant respectfully submits as follows.",
+    "para_1_standing_and_relationship": "The complainant company is the payee. Its Manager (Finance & Accounts), S. Balaji, has personal knowledge of these transactions and authority under the Board Resolution dated 05.01.2026.",
+    "para_2_debt_and_cheque_issuance": "The company supplied steel shafts under invoices SPC/401, SPC/455 and SPC/512 for Rs. 12,40,000/-, acknowledged by delivery challans and e-Way bills. In part discharge of this legally enforceable debt, Accused No. 1 issued cheques No. 001472 dated 10.12.2025 and No. 001473 dated 15.12.2025 on Axis Bank, Guindy Branch, Chennai, each for Rs. 5,00,000/-. Each cheque is for five lakh rupees.",
+    "para_3_presentation_and_dishonour": "Both cheques were presented within validity on 18.12.2025 through State Bank of India, Ambattur Industrial Estate Branch, Chennai. Separate return memos dated and received on 20.12.2025 recorded “Payment Stopped by Drawer”. The collection account is DEMO002.",
+    "para_4_statutory_demand_notice": "Within 30 days of receipt, the complainant dispatched a composite written demand by RPAD on 06.01.2026 for Rs. 10,00,000/- within 15 days. Signed acknowledgment cards establish service on all three accused on 08.01.2026.",
+    "para_5_non_payment_and_cause_of_action": "The reply dated 21.01.2026 alleged quality defects, which the complainant disputes. No payment was made within 15 days ending 23.01.2026. The cause of action arose on 24.01.2026.",
+    "para_6_vicarious_liability_sec_141": "Accused No. 1 is the drawer. At the material time Accused Nos. 2 and 3 were in charge of and responsible for its business. Accused No. 2 signed both cheques. Accused No. 3 managed purchases and finances and consented to their issue. The complainant accordingly invokes Section 141.",
+    "para_7_territorial_jurisdiction": "The complainant maintains the account used for collection at State Bank of India, Ambattur Industrial Estate Branch, Chennai. That branch lies within this Court’s jurisdiction under Section 142(2)(a) of the Act.",
+    "para_8_limitation": "This complaint is presented on 05.02.2026, within one month of accrual of the cause of action under Section 142(1)(b).",
+    "para_9_presumptions_and_non_duplication": "The complainant relies on the presumptions under Sections 118 and 139 of the Act and confirms that no other complaint or proceeding has been filed on the same cheques.",
+    "prayer": "The complainant respectfully prays that this Court take cognizance, summon and try the accused, impose the punishment authorised by law upon conviction and award appropriate compensation to the complainant.",
+    "signature_and_counsel_block": "Ambattur, 05.02.2026\nS. Balaji for the complainant                         A. Meera, Counsel\nEnrolment DEMO/2026, 12, Example Road, Chennai",
+    "verification_affidavit": "IN THE COURT OF THE FAST TRACK COURT (MAGISTERIAL LEVEL), AMBATTUR, TIRUVALLUR DISTRICT\nM/s Shakti Precision Components Pvt. Ltd. v. M/s Orion Auto Ancillaries Pvt. Ltd.\nI, S. Balaji, verify that the facts stated above are true to my personal knowledge and the records relied upon. Nothing material has been concealed.\nVerified at Ambattur on 05.02.2026.                           S. Balaji, Deponent"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "type": "bail",
+  "sha256": "2e03d1b90255ed4b1dd85677bb25fe2528c3275f0ed4d87ffb31405ee6eab82b",
+  "facts": {
+    "parties": [
+      "Vigneshwaran Palanisamy",
+      "State of Tamil Nadu"
+    ],
+    "doc_subtype": null,
+    "dates": [
+      "18.01.2026",
+      "24.01.2026",
+      "25.01.2026",
+      "27.01.2026",
+      "29.01.2026",
+      "15.02.2026"
+    ],
+    "amounts": [
+      "Rs. 42,00,000",
+      "Rs. 17,00,000",
+      "Rs. 25,00,000"
+    ],
+    "fir": "Crime No. 142 of 2026 dated 18.01.2026",
+    "station": "City Crime Branch (CCB), Coimbatore City",
+    "offences": "Sections 316(2), 318(4) and 61(2) BNS, 2023",
+    "custody": "The applicant, a cotton yarn commission agent, was arrested on 24.01.2026 and remanded by Judicial Magistrate No. III, Coimbatore, on 25.01.2026. After police custody from 27.01.2026 to 29.01.2026 he returned to judicial custody in Central Prison, Coimbatore."
+  },
+  "sections": {
+    "court_and_case_header": "IN THE COURT OF THE PRINCIPAL SESSIONS JUDGE, COIMBATORE\nBail application No. ______ of 2026",
+    "memo_of_parties_and_fir_particulars": "Vigneshwaran Palanisamy, aged 31 years, S/o K. Palanisamy, Door No. 45, Avinashi Road, Peelamedu, Coimbatore - 641004   … Applicant (in custody)\nVersus\nState of Tamil Nadu through City Crime Branch (CCB), Coimbatore City   … Respondent\nCrime No. 142 of 2026 dated 18.01.2026\nSections 316(2), 318(4) and 61(2) BNS, 2023",
+    "application_heading_and_opening": "APPLICATION FOR REGULAR BAIL UNDER SECTION 483 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023\nThe applicant respectfully submits as follows.",
+    "para_1_applicant_and_custody_details": "The applicant, a cotton yarn commission agent, was arrested on 24.01.2026 and remanded by Judicial Magistrate No. III, Coimbatore, on 25.01.2026. After police custody from 27.01.2026 to 29.01.2026 he returned to judicial custody in Central Prison, Coimbatore.",
+    "para_2_prior_bail_history_and_antecedents": "This is his first bail application. He has no criminal antecedents or other pending cases.",
+    "para_3_facts_and_grounds_for_bail": "The prosecution alleges that Accused No. 1 bought 400 bags of yarn from M/s Lakshmi Spinning Mills through the applicant, paid Rs. 17,00,000/- against Rs. 42,00,000/- and diverted the stock. The unpaid balance is Rs. 25,00,000/-.\n\nThe invoices name the purchaser. The applicant earned only a 1.5% commission and denies receiving the goods. He submits that the dispute concerns a credit sale. Police have seized the invoices, e-Way bills, bank statements and ledgers. Questioning is complete and no recovery remains. His permanent home in Coimbatore and responsibility for his aged parents and young child make flight unlikely.",
+    "para_4_statutory_undertakings": "The applicant undertakes to attend as required by the bond, cooperate with the investigation and refrain from any similar offence. The applicant will neither directly nor indirectly induce, threaten or make promises to anyone acquainted with the case, dissuade disclosure to the Court or police, or tamper with evidence.",
+    "para_5_bond_and_surety_readiness": "The applicant is ready to execute a bond and furnish solvent sureties as directed, with the declarations required under Section 486 BNSS.",
+    "prayer": "The applicant respectfully prays that this Court order release on regular bail in Crime No. 142 of 2026 on such terms as it considers appropriate and grant any other appropriate relief.",
+    "signature_and_counsel_block": "Coimbatore, 15.02.2026\nA. Meera, Counsel for the applicant\nEnrolment DEMO/2026, 12, Example Road, Chennai",
+    "verification_or_affidavit": "I, Vigneshwaran Palanisamy, verify that the facts stated above are true to my knowledge and the case records. I have disclosed all previous bail applications and concealed no material fact.\nCoimbatore, 15.02.2026                              Vigneshwaran Palanisamy, Applicant"
+  }
+}

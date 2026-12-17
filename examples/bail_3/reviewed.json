@@ -1,0 +1,41 @@
+{
+  "type": "bail",
+  "sha256": "cdd2af14845823836e6402e76707ec8b5dfd91b9b701f520c0eb3fffecdc41cb",
+  "facts": {
+    "parties": [
+      "Harishankar Rajan",
+      "State of Tamil Nadu"
+    ],
+    "doc_subtype": null,
+    "dates": [
+      "14.11.2025",
+      "19.11.2025",
+      "20.11.2025",
+      "14.02.2026",
+      "02.02.2026",
+      "12.11.2025",
+      "28.01.2026",
+      "04.02.2026"
+    ],
+    "amounts": [
+      "Rs. 14,50,000"
+    ],
+    "fir": "Crime No. 319 of 2025 dated 14.11.2025",
+    "station": "Tambaram Police Station, Tambaram Commissionerate",
+    "offences": "Sections 303(2), 317(2) and 3(5) BNS, 2023",
+    "custody": "The applicant, a delivery executive, was arrested on 19.11.2025 and remanded on 20.11.2025 by Judicial Magistrate No. I, Tambaram. He remains in Central Prison, Puzhal, Chennai."
+  },
+  "sections": {
+    "court_and_case_header": "IN THE COURT OF THE PRINCIPAL DISTRICT AND SESSIONS JUDGE, CHENGALPATTU\nBail application No. ______ of 2026",
+    "memo_of_parties_and_fir_particulars": "Harishankar Rajan, Accused No. 3, aged 27 years, S/o N. Rajan, No. 11, Perumal Koil Street, Tambaram West, Chennai - 600045   … Applicant (in custody)\nVersus\nState of Tamil Nadu through Tambaram Police Station, Tambaram Commissionerate   … Respondent\nCrime No. 319 of 2025 dated 14.11.2025\nSections 303(2), 317(2) and 3(5) BNS, 2023",
+    "application_heading_and_opening": "APPLICATION FOR REGULAR BAIL UNDER SECTION 483 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023\nThe applicant respectfully submits as follows.",
+    "para_1_applicant_and_custody_details": "The applicant, a delivery executive, was arrested on 19.11.2025 and remanded on 20.11.2025 by Judicial Magistrate No. I, Tambaram. He remains in Central Prison, Puzhal, Chennai.",
+    "para_2_prior_bail_history_and_antecedents": "This is his first bail application. He has no convictions or other pending cases. This Court granted bail to Accused No. 1 in Crl.M.P. No. 412 of 2026 on 28.01.2026 and Accused No. 2 in Crl.M.P. No. 489 of 2026 on 04.02.2026.",
+    "para_3_facts_and_grounds_for_bail": "The complaint concerns 35 smartphones worth Rs. 14,50,000/- lost in transit on 12.11.2025. The only role attributed to the applicant is unloading two cartons, on the statement of Accused No. 1. No phone or cash was recovered from him or his home. He seeks parity with the driver and warehouse supervisor already released.\n\nThe final report was filed on 02.02.2026 and taken on file as C.C. No. 48 of 2026. No recovery or custodial questioning remains. The applicant lives permanently in Tambaram with his widowed mother and is unlikely to abscond.",
+    "para_4_statutory_undertakings": "The applicant undertakes to attend as required by the bond, cooperate with the investigation and refrain from any similar offence. The applicant will neither directly nor indirectly induce, threaten or make promises to anyone acquainted with the case, dissuade disclosure to the Court or police, or tamper with evidence.",
+    "para_5_bond_and_surety_readiness": "The applicant is ready to execute a bond and furnish two solvent sureties as directed, with the declarations required under Section 486 BNSS.",
+    "prayer": "The applicant respectfully prays that this Court order release on regular bail in Crime No. 319 of 2025 on such terms as it considers appropriate and grant any other appropriate relief.",
+    "signature_and_counsel_block": "Chengalpattu, 14.02.2026\nA. Meera, Counsel for the applicant\nEnrolment DEMO/2026, 12, Example Road, Chennai",
+    "verification_or_affidavit": "I, Harishankar Rajan, verify that the facts stated above are true to my knowledge and the case records. I have disclosed all previous bail applications and concealed no material fact.\nChengalpattu, 14.02.2026                              Harishankar Rajan, Applicant"
+  }
+}

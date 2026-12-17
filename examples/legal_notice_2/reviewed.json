@@ -1,0 +1,36 @@
+{
+  "type": "legal_notice",
+  "sha256": "d3f7cc744851d0de0febf69fc173e3b7b0fecfcef69098f22345d96ca2504c61",
+  "facts": {
+    "parties": [
+      "Mrs. Meenakshi Sundaram, No. 18, 2nd Cross Street, Kasturba Nagar, Adyar, Chennai - 600020, owner of the premises",
+      "Mr. Rajeshwar Menon, proprietor, Menon Fitness & Nutrition Hub\nShop No. G-3, Ground Floor, Sundaram Arcade, Door No. 112, Lattice Bridge Road, Adyar, Chennai - 600020\nAlso at Flat No. 4B, Greenways Apartments, Besant Nagar, Chennai - 600090"
+    ],
+    "doc_subtype": "tenant_eviction",
+    "dates": [
+      "01.04.2023",
+      "10.02.2026"
+    ],
+    "amounts": [
+      "Rs. 48,000",
+      "Rs. 2,50,000",
+      "Rs. 3,36,000",
+      "Rs. 2,500"
+    ],
+    "subject": "Termination of tenancy of Shop No. G-3 and demand for rent arrears",
+    "deadline": "15 days from receipt"
+  },
+  "sections": {
+    "advocate_letterhead_and_ref": "LEGAL NOTICE\nA. Meera, Advocate   /   12, Example Road, Chennai\nDEMO/2026     0000000000     meera@example.invalid",
+    "date_and_mode_of_dispatch": "Ref. LN/2/2026                     10.02.2026                     By registered post AD",
+    "addressee_block": "To\nMr. Rajeshwar Menon, proprietor, Menon Fitness & Nutrition Hub\nShop No. G-3, Ground Floor, Sundaram Arcade, Door No. 112, Lattice Bridge Road, Adyar, Chennai - 600020\nAlso at Flat No. 4B, Greenways Apartments, Besant Nagar, Chennai - 600090",
+    "subject_line": "Termination of tenancy of Shop No. G-3 and demand for rent arrears",
+    "salutation_and_instruction_opening": "Dear Sir or Madam,\nUnder instructions from Mrs. Meenakshi Sundaram, No. 18, 2nd Cross Street, Kasturba Nagar, Adyar, Chennai - 600020, owner of the premises, I give you the following notice.",
+    "para_1_tenancy_terms": "The unregistered lease dated 01.04.2023 covered the above shop of 850 sq. ft. for 11 months. The tenancy continued month to month. Rent was increased by agreement to Rs. 48,000/- payable by the 5th of each month, with electricity payable separately to TANGEDCO. My client holds a refundable interest-free deposit of Rs. 2,50,000/-.",
+    "para_2_breach_arrears_or_overstay": "Rent remains unpaid from July 2025 through January 2026, a total of Rs. 3,36,000/-. My client states that in November 2025 you erected a permanent brick partition and sublet half the front portion to a mobile accessories kiosk without written consent. Her son Arjun Sundaram requires the shop for a pharmacy and healthcare outlet.",
+    "para_3_legal_basis_and_termination": "My client gives notice under Section 106 of the Transfer of Property Act, 1882, terminating the monthly tenancy on expiry of 15 days from your receipt of this notice.",
+    "para_4_demand_vacate_and_pay": "By that date, vacate and deliver peaceful vacant possession, restore the partition wall, clear electricity dues and pay Rs. 3,36,000/- in arrears, subject to adjustment of the Rs. 2,50,000/- deposit after physical inspection.",
+    "para_5_consequences": "If you fail to comply, my client will seek eviction and claim mesne profits at Rs. 2,500/- per day for continued occupation.",
+    "office_record_and_signature": "Without prejudice to my client’s rights. A signed copy will be retained in my office.\nYours faithfully,\nA. Meera, Advocate"
+  }
+}

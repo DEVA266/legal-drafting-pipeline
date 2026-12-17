@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import argparse
-import sys
 from pathlib import Path
 
 from .config import PipelineConfig
@@ -60,6 +59,7 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Save a .trace.json file with extracted facts, retrieved corpus matches, and grounding checks.",
     )
+    parser.add_argument("--reviewed", type=Path, help="Render an input-bound reviewed JSON example offline.")
     return parser
 
 
@@ -68,21 +68,19 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     config = PipelineConfig.from_env(provider=args.provider, model=args.model)
-    result = run_pipeline(
-        doc_type=args.doc_type,
-        facts_path=args.facts,
-        out_path=args.out,
-        config=config,
-        subtype=args.subtype,
-        export_pdf=args.pdf,
-        save_trace=args.trace,
-    )
-
-    ungrounded = {
-        s.section_id: s.ungrounded_numbers
-        for s in result.sections
-        if s.ungrounded_numbers
-    }
+    try:
+        result = run_pipeline(
+            reviewed=args.reviewed,
+            doc_type=args.doc_type,
+            facts_path=args.facts,
+            out_path=args.out,
+            config=config,
+            subtype=args.subtype,
+            export_pdf=args.pdf,
+            save_trace=args.trace,
+        )
+    except (ValueError, RuntimeError, FileNotFoundError) as exc:
+        parser.error(str(exc))
 
     print(f"Generated {result.doc_type} draft: {result.out_docx_path}")
     print(f"Skeleton used: {result.skeleton_path.relative_to(config.repo_root)}")
@@ -91,8 +89,6 @@ def main(argv: list[str] | None = None) -> int:
         print(f"PDF exported: {result.out_pdf_path}")
     if result.trace_path:
         print(f"Trace saved: {result.trace_path}")
-    if ungrounded:
-        print(f"Grounding notice (verify numbers): {ungrounded}", file=sys.stderr)
     return 0
 
 

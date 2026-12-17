@@ -1,0 +1,50 @@
+{
+  "type": "sec138",
+  "sha256": "8faeeaa8f448df3d6cdf73fb2588ec7d3b294cb835f9eb21718b167d1c6aba21",
+  "facts": {
+    "parties": [
+      "Anand Kumar Sharma, S/o Late Harish Chandra Sharma, House No. B-214, Sector 19, Noida, Gautam Buddh Nagar, Uttar Pradesh - 201301",
+      "Deepak Malhotra, S/o Suresh Malhotra, C-78, Vivek Vihar Phase-I, Delhi - 110095, also at Plot No. 15, Kirti Nagar Timber Market, New Delhi - 110015"
+    ],
+    "doc_subtype": null,
+    "dates": [
+      "12.05.2025",
+      "12.11.2025",
+      "20.11.2025",
+      "24.11.2025",
+      "26.11.2025",
+      "27.11.2025",
+      "15.12.2025",
+      "17.12.2025",
+      "18.12.2025",
+      "02.01.2026",
+      "03.01.2026",
+      "19.01.2026"
+    ],
+    "amounts": [
+      "Rs. 6,00,000"
+    ],
+    "cheques": [
+      "482915"
+    ],
+    "collection_branch": "HDFC Bank, Sector 18 Branch, Noida",
+    "court": "Judicial Magistrate First Class, Gautam Buddh Nagar, Noida",
+    "filing_date": "19.01.2026"
+  },
+  "sections": {
+    "court_and_case_header": "IN THE COURT OF THE JUDICIAL MAGISTRATE FIRST CLASS, GAUTAM BUDDH NAGAR, NOIDA\nCriminal complaint No. ______ of 2026",
+    "memo_of_parties": "Anand Kumar Sharma, S/o Late Harish Chandra Sharma, House No. B-214, Sector 19, Noida, Gautam Buddh Nagar, Uttar Pradesh - 201301   … Complainant\nVersus\nDeepak Malhotra, S/o Suresh Malhotra, C-78, Vivek Vihar Phase-I, Delhi - 110095, also at Plot No. 15, Kirti Nagar Timber Market, New Delhi - 110015   … Accused",
+    "complaint_heading_and_opening": "COMPLAINT UNDER SECTION 138 READ WITH SECTION 142 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881\nThe complainant respectfully submits as follows.",
+    "para_1_standing_and_relationship": "The complainant is the payee. The accused, a family friend for over 10 years, sought working capital for a timber consignment.",
+    "para_2_debt_and_cheque_issuance": "On 12.05.2025 the complainant advanced Rs. 6,00,000/- by RTGS, UTR HDFCR5202505128841209. The accused signed a receipt and promissory note payable by 12.11.2025. In discharge of this legally enforceable debt he issued cheque No. 482915 dated 20.11.2025 for Rs. 6,00,000/- on ICICI Bank, Vivek Vihar Branch, Delhi. The cheque sum is six lakh rupees.",
+    "para_3_presentation_and_dishonour": "The cheque was presented within validity on 24.11.2025 through HDFC Bank, Sector 18 Branch, Noida. The return memo dated 26.11.2025, received on 27.11.2025, recorded “Funds Insufficient”. The collection account is DEMO001.",
+    "para_4_statutory_demand_notice": "Within 30 days of receipt of the memo, counsel sent a written demand on 15.12.2025 by Speed Post AD for Rs. 6,00,000/- within 15 days. Tracking records ED449182735IN and ED449182749IN show delivery at the shop on 17.12.2025 and residence on 18.12.2025.",
+    "para_5_non_payment_and_cause_of_action": "The accused neither replied nor paid. Even on the later delivery date, the 15 days expired on 02.01.2026. On that calculation the cause of action arose on 03.01.2026.",
+    "para_7_territorial_jurisdiction": "The complainant maintains the account used for collection at HDFC Bank, Sector 18 Branch, Noida. That branch lies within this Court’s jurisdiction under Section 142(2)(a) of the Act.",
+    "para_8_limitation": "This complaint is presented on 19.01.2026, within one month of accrual of the cause of action under Section 142(1)(b).",
+    "para_9_presumptions_and_non_duplication": "The complainant relies on the presumptions under Sections 118 and 139 of the Act and confirms that no other complaint or proceeding has been filed on the same cheque.",
+    "prayer": "The complainant respectfully prays that this Court take cognizance, summon and try the accused, impose the punishment authorised by law upon conviction and award appropriate compensation to the complainant.",
+    "signature_and_counsel_block": "Noida, 19.01.2026\nAnand Kumar Sharma for the complainant                         A. Meera, Counsel\nEnrolment DEMO/2026, 12, Example Road, Chennai",
+    "verification_affidavit": "IN THE COURT OF THE JUDICIAL MAGISTRATE FIRST CLASS, GAUTAM BUDDH NAGAR, NOIDA\nAnand Kumar Sharma v. Deepak Malhotra\nI, Anand Kumar Sharma, verify that the facts stated above are true to my personal knowledge and the records relied upon. Nothing material has been concealed.\nVerified at Noida on 19.01.2026.                           Anand Kumar Sharma, Deponent"
+  }
+}

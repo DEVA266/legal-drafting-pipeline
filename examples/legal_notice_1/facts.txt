@@ -1,0 +1,21 @@
+Client Details:
+Sender is M/s Apex Cloud Solutions Pvt. Ltd., a company registered under the Companies Act, 2013, having its registered office at Plot No. 42, TIDEL Park Road, Taramani, Chennai - 600113, Tamil Nadu. Represented by its Authorized Signatory and Director, Mr. Karthikeyan Subramanian, S/o Late R. Subramanian, aged 39 years (Board Resolution dated 10.01.2026).
+
+Opposite Party Details:
+Recipient is M/s NovaRetail Ventures India Pvt. Ltd., having its corporate office at 4th Floor, Prestige Tech Park, Outer Ring Road, Marathahalli, Bengaluru - 560103, Karnataka. Represented by its Managing Director, Mr. Vikramaditya Rao, S/o Mr. Narayana Rao.
+
+Background & Contract:
+On 14.03.2025, both companies executed a Master Software Development Agreement (MSDA) for building a custom inventory and warehouse management ERP module for NovaRetail. Total project value agreed was Rs. 18,50,000/- plus 18% GST. Payment terms under Clause 4.2 of the MSDA required 30% advance (paid), 40% upon User Acceptance Testing (UAT) sign-off, and 30% within 15 days of final production deployment. Clause 7.1 stipulated interest at 18% per annum on delayed payments beyond 15 days from invoice date.
+
+Performance & Default:
+Apex Cloud completed UAT on 22.07.2025, and NovaRetail's CTO signed the UAT Acceptance Certificate on 25.07.2025. Final production go-live was completed on 18.09.2025. Client raised two tax invoices:
+1. Invoice No. ACS/2025-26/089 dated 28.07.2025 for Rs. 8,73,200/- (Rs. 7,40,000/- + Rs. 1,33,200/- GST).
+2. Invoice No. ACS/2025-26/114 dated 20.09.2025 for Rs. 6,54,900/- (Rs. 5,55,000/- + Rs. 99,900/- GST).
+
+Total outstanding principal across both invoices is Rs. 15,28,100/-. Despite using the live ERP system across 12 warehouses since September 2025, NovaRetail failed to pay either invoice. Client sent reminder emails on 15.10.2025, 04.11.2025, and 12.12.2025. On 19.12.2025, Mr. Vikramaditya Rao replied via email acknowledging the liability and promising full clearance by 15.01.2026, which was not honored.
+
+Relief / Demand Sought:
+Demand payment of Rs. 15,28,100/- towards unpaid invoices along with contractual interest of Rs. 1,18,450/- calculated at 18% p.a. up to 10.02.2026 (plus pendente lite interest), plus Rs. 25,000/- towards legal notice charges, within 15 days of receipt of notice, failing which client will initiate commercial recovery proceedings before the Commercial Court in Chennai / invoke arbitration under Clause 14 of the MSDA.
+
+Additional synthetic instructions for this example only
+Advocate A. Meera, 12, Example Road, Chennai, is instructed to issue notice LN/1/2026 dated 10.02.2026 by registered post AD. A signed office copy will be retained. Counsel enrolment DEMO/2026, 12, Example Road, Chennai, telephone 0000000000, meera@example.invalid.

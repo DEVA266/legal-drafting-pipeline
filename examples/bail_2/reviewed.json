@@ -1,0 +1,38 @@
+{
+  "type": "bail",
+  "sha256": "f46be14b7e51527e6248197e1f2a5508e670ca65018645abe975a7272ab143a8",
+  "facts": {
+    "parties": [
+      "Nila Raman",
+      "State of Tamil Nadu"
+    ],
+    "doc_subtype": null,
+    "dates": [
+      "01.02.2026",
+      "03.02.2026",
+      "04.02.2026",
+      "28.01.2026",
+      "12.02.2026"
+    ],
+    "amounts": [
+      "Rs. 2,40,000"
+    ],
+    "fir": "Crime No. 86 of 2026 dated 01.02.2026",
+    "station": "Tallakulam Police Station, Madurai",
+    "offences": "Section 318(4) BNS, 2023",
+    "custody": "The applicant was arrested on 03.02.2026. The Judicial Magistrate, Madurai, remanded her on 04.02.2026. She remains in judicial custody in Madurai Central Prison."
+  },
+  "sections": {
+    "court_and_case_header": "IN THE COURT OF THE SESSIONS JUDGE, MADURAI\nBail application No. ______ of 2026",
+    "memo_of_parties_and_fir_particulars": "Nila Raman, D/o K. Raman, aged 29 years, bookkeeper, 14, Lake Street, Madurai   … Applicant (in custody)\nVersus\nState of Tamil Nadu through Tallakulam Police Station, Madurai   … Respondent\nCrime No. 86 of 2026 dated 01.02.2026\nSection 318(4) BNS, 2023",
+    "application_heading_and_opening": "APPLICATION FOR REGULAR BAIL UNDER SECTION 483 OF THE BHARATIYA NAGARIK SURAKSHA SANHITA, 2023\nThe applicant respectfully submits as follows.",
+    "para_1_applicant_and_custody_details": "The applicant was arrested on 03.02.2026. The Judicial Magistrate, Madurai, remanded her on 04.02.2026. She remains in judicial custody in Madurai Central Prison.",
+    "para_2_prior_bail_history_and_antecedents": "This is her first bail application. She has no criminal antecedents or other pending cases.",
+    "para_3_facts_and_grounds_for_bail": "The prosecution alleges that the applicant induced a supplier to transfer Rs. 2,40,000/- on 28.01.2026 against a fictitious purchase order. She disputes authorising that order. Her duties were confined to ledger entries and her account received none of the funds.\n\nPolice have seized the ledger and office computer. No further recovery or custodial questioning is required. She has permanent employment in Madurai and lives there with her parents. These ties make flight unlikely.",
+    "para_4_statutory_undertakings": "The applicant undertakes to attend as required by the bond, cooperate with the investigation and refrain from any similar offence. The applicant will neither directly nor indirectly induce, threaten or make promises to anyone acquainted with the case, dissuade disclosure to the Court or police, or tamper with evidence.",
+    "para_5_bond_and_surety_readiness": "The applicant is ready to execute a bond and furnish solvent sureties as directed, with the declarations required under Section 486 BNSS.",
+    "prayer": "The applicant respectfully prays that this Court order release on regular bail in Crime No. 86 of 2026 on such terms as it considers appropriate and grant any other appropriate relief.",
+    "signature_and_counsel_block": "Madurai, 12.02.2026\nA. Meera, Counsel for the applicant\nEnrolment DEMO/2026, 12, Example Road, Chennai",
+    "verification_or_affidavit": "I, Nila Raman, verify that the facts stated above are true to my knowledge and the case records. I have disclosed all previous bail applications and concealed no material fact.\nMadurai, 12.02.2026                              Nila Raman, Applicant"
+  }
+}

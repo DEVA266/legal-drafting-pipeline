@@ -8,7 +8,6 @@ import re
 from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Any
 
 from pypdf import PdfReader
 
@@ -92,7 +91,7 @@ class RetrievedSection:
 
 
 class CorpusRetriever:
-    """BM25-style section retriever over Task 1 PDFs and JSON/MD corpus metadata."""
+    """BM25-style section retriever over Task 1 PDFs and curated section examples."""
 
     def __init__(self, repo_root: Path) -> None:
         self.repo_root = repo_root
@@ -149,36 +148,27 @@ class CorpusRetriever:
                         text=body,
                     )
 
-        # 2. Index structured source metadata from corpus/sources-json/*.json
-        sources_json_dir = self.repo_root / "corpus" / "sources-json"
-        if sources_json_dir.is_dir():
-            for json_path in sorted(sources_json_dir.glob("*.json")):
-                try:
-                    data: dict[str, Any] = json.load(json_path.open("r", encoding="utf-8-sig"))
-                except Exception:  # noqa: BLE001
-                    continue
-                raw_type = str(data.get("doc_type", json_path.stem))
-                doc_hint = (
-                    "sec138"
-                    if "138" in raw_type
-                    else "bail"
-                    if "bail" in raw_type
-                    else "legal_notice"
-                )
-                for src in data.get("sources", []):
-                    src_id = str(src.get("id", json_path.stem))
-                    title = str(src.get("title", ""))
-                    scope = str(src.get("scope", ""))
-                    src_type = str(src.get("source_type", ""))
-                    body = f"Reference Sample: {title}\nScope & Structure: {scope}\nSource Type: {src_type}".strip()
+        # Only actual drafting examples are candidates. Metadata supplies attribution.
+        catalog = {}
+        for path in (self.repo_root / "corpus/sources-json").glob("*.json"):
+            data = json.loads(path.read_text(encoding="utf-8-sig"))
+            for group in [data, *data.get("categories", [])]:
+                for sample in group.get("sources", []):
+                    catalog[sample["id"]] = sample
+        self.source_files = {Path(info["local_file"]).stem: info["local_file"] for info in catalog.values() if info.get("local_file")}
+        self.source_urls = {key: info["url"] for key, info in catalog.items()}
+        for chunk in self.chunks:
+            key = chunk.source_id.rsplit("_", 1)[0]
+            if key in catalog:
+                self.source_urls[chunk.source_id] = catalog[key]["url"]
+        examples = json.loads((self.repo_root / "corpus/sections.json").read_text(encoding="utf8"))
+        for kind, sources in examples.items():
+            for key, entries in sources.items():
+                info = catalog[key]
+                for heading, body in entries.items():
                     self._add_chunk(
-                        chunk_id=f"{json_path.stem}#{src_id}",
-                        doc_type_hint=doc_hint,
-                        subtype_hint=str(src.get("category", "general")).replace("-", "_"),
-                        source_id=src_id,
-                        source_title=title,
-                        section_heading=title,
-                        text=body,
+                        chunk_id=f"{key}#{heading}", doc_type_hint=kind, subtype_hint="general",
+                        source_id=key, source_title=info["title"], section_heading=heading, text=body,
                     )
 
         # Compute IDF statistics
@@ -207,16 +197,24 @@ class CorpusRetriever:
                 " ".join(section.must_contain),
                 " ".join(section.mandatory_averments),
                 section.drafting_notes,
-                facts_context[:400],
             ]
         )
         q_tokens = _tokenize(query_text)
+        context = set(_tokenize(facts_context))
         n_docs = len(self.chunks)
         k1 = 1.5
         b = 0.75
 
         scored: list[RetrievedSection] = []
         for chunk in self.chunks:
+            if chunk.doc_type_hint != doc_type:
+                continue
+            if doc_type == "legal_notice" and subtype and chunk.subtype_hint not in {
+                subtype, "general_notice", "general"
+            }:
+                continue
+            if doc_type != "legal_notice" and chunk.section_heading != section.id:
+                continue
             tf_map = Counter(chunk.tokens)
             dl = len(chunk.tokens)
             bm25 = 0.0
@@ -228,9 +226,9 @@ class CorpusRetriever:
                 tf = tf_map[q]
                 bm25 += idf * ((tf * (k1 + 1)) / (tf + k1 * (1 - b + b * dl / self._avg_len)))
 
-            # Affinity boost for matching doc_type and subtype
-            if chunk.doc_type_hint == doc_type:
-                bm25 *= 1.6
+            bm25 += 0.12 * len(context.intersection(tf_map))
+            if chunk.section_heading == section.id:
+                bm25 += 10
             if subtype and chunk.subtype_hint == subtype:
                 bm25 *= 1.35
 

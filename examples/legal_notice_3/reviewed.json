@@ -1,0 +1,43 @@
+{
+  "type": "legal_notice",
+  "sha256": "43a0735d0285fbe2dfc1553cec4cea2fca5bde01287be81d7ff84444d27ff4df",
+  "facts": {
+    "parties": [
+      "Mr. Pranav Natarajan, Flat No. 302, Shanthi Enclave, Anna Nagar West, Chennai - 600040",
+      "M/s FinEdge Analytics India Pvt. Ltd.\nAttention Mr. Siddharth Menon, CEO, and Ms. Kavitha Krishnan, Head of Human Resources\n7th Floor, Olympia Tech Park, Guindy, Chennai - 600032"
+    ],
+    "doc_subtype": "salary_non_payment",
+    "dates": [
+      "02.02.2024",
+      "04.01.2026",
+      "06.01.2026",
+      "15.01.2026",
+      "27.01.2026",
+      "05.02.2026",
+      "10.02.2026"
+    ],
+    "amounts": [
+      "Rs. 24,00,000",
+      "Rs. 1,62,500",
+      "Rs. 21,000",
+      "Rs. 3,25,000",
+      "Rs. 97,500",
+      "Rs. 6,06,000"
+    ],
+    "subject": "Unpaid employment dues of Rs. 6,06,000/- and service documents for FEA-1084",
+    "deadline": "15 days from receipt"
+  },
+  "sections": {
+    "advocate_letterhead_and_ref": "LEGAL NOTICE\nA. Meera, Advocate   /   12, Example Road, Chennai\nDEMO/2026     0000000000     meera@example.invalid",
+    "date_and_mode_of_dispatch": "Ref. LN/3/2026                     10.02.2026                     By registered post AD",
+    "addressee_block": "To\nM/s FinEdge Analytics India Pvt. Ltd.\nAttention Mr. Siddharth Menon, CEO, and Ms. Kavitha Krishnan, Head of Human Resources\n7th Floor, Olympia Tech Park, Guindy, Chennai - 600032",
+    "subject_line": "Unpaid employment dues of Rs. 6,06,000/- and service documents for Pranav Natarajan (FEA-1084)",
+    "salutation_and_instruction_opening": "Dear Sir or Madam,\nUnder instructions from Mr. Pranav Natarajan, Flat No. 302, Shanthi Enclave, Anna Nagar West, Chennai - 600040, I give you the following notice.",
+    "para_1_employment_and_remuneration": "You appointed my client Senior Data Architect by letter dated 02.02.2024 at an annual CTC of Rs. 24,00,000/-. Net monthly salary of Rs. 1,62,500/- was payable on the last working day of each month. He duly performed his duties from 02.02.2024 through 04.01.2026.",
+    "para_2_unpaid_dues_and_reminders": "On 04.01.2026 you revoked system access and terminated employment with immediate effect by email citing organisational restructuring. My client returned the laptop and ID card against a signed clearance receipt on 06.01.2026. His emails of 15.01.2026, 27.01.2026 and 05.02.2026 have not secured payment.",
+    "para_3_legal_basis": "Clause 9 requires 60 days’ written notice or pay in lieu for termination without cause, together with unused privilege leave encashment. My client received no prior written notice. He claims the following sums.\n\nDecember 2025 salary                              Rs. 1,62,500/-\nJanuary 2026 salary for 4 working days     Rs. 21,000/-\nPay in lieu of notice                                   Rs. 3,25,000/-\nEncashment of 18 days of leave                 Rs. 97,500/-",
+    "para_4_demand": "Within 15 days of receipt, pay the total of Rs. 6,06,000/- with interest claimed at 12% per annum from 04.01.2026 until realisation and issue the Relieving Letter and Experience Certificate. Please remit by NEFT to the designated salary account.",
+    "para_5_consequences": "In default, my client will pursue recovery before the Civil Court in Chennai and proceedings before the competent authority under the Tamil Nadu Shops and Establishments Act, 1947.",
+    "office_record_and_signature": "Without prejudice to my client’s rights. A signed copy will be retained in my office.\nYours faithfully,\nA. Meera, Advocate"
+  }
+}

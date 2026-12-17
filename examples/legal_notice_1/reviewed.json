@@ -1,0 +1,53 @@
+{
+  "type": "legal_notice",
+  "sha256": "7f8e13f985a0ab9c9a1add3e00c80e4dca8ed5051812530bbca49273c17b6b9a",
+  "facts": {
+    "parties": [
+      "M/s Apex Cloud Solutions Pvt. Ltd., Plot No. 42, TIDEL Park Road, Taramani, Chennai - 600113, acting through its Director Karthikeyan Subramanian under Board Resolution dated 10.01.2026",
+      "M/s NovaRetail Ventures India Pvt. Ltd., through Vikramaditya Rao, Managing Director\n4th Floor, Prestige Tech Park, Outer Ring Road, Marathahalli, Bengaluru - 560103"
+    ],
+    "doc_subtype": "breach_of_contract",
+    "dates": [
+      "10.01.2026",
+      "14.03.2025",
+      "22.07.2025",
+      "25.07.2025",
+      "18.09.2025",
+      "28.07.2025",
+      "20.09.2025",
+      "15.10.2025",
+      "04.11.2025",
+      "12.12.2025",
+      "19.12.2025",
+      "15.01.2026",
+      "10.02.2026"
+    ],
+    "amounts": [
+      "Rs. 18,50,000",
+      "Rs. 8,73,200",
+      "Rs. 7,40,000",
+      "Rs. 1,33,200",
+      "Rs. 6,54,900",
+      "Rs. 5,55,000",
+      "Rs. 99,900",
+      "Rs. 15,28,100",
+      "Rs. 1,18,450",
+      "Rs. 25,000"
+    ],
+    "subject": "Demand for Rs. 15,28,100/- in unpaid ERP development invoices",
+    "deadline": "15 days from receipt"
+  },
+  "sections": {
+    "advocate_letterhead": "LEGAL NOTICE\nA. Meera, Advocate   /   12, Example Road, Chennai\nDEMO/2026     0000000000     meera@example.invalid",
+    "date_and_addressee": "Ref. LN/1/2026                     10.02.2026                     By registered post AD\nTo\nM/s NovaRetail Ventures India Pvt. Ltd., through Vikramaditya Rao, Managing Director\n4th Floor, Prestige Tech Park, Outer Ring Road, Marathahalli, Bengaluru - 560103",
+    "subject_line": "Demand for Rs. 15,28,100/- in unpaid ERP development invoices",
+    "salutation_and_instruction_opening": "Dear Sir or Madam,\nUnder instructions from M/s Apex Cloud Solutions Pvt. Ltd., Plot No. 42, TIDEL Park Road, Taramani, Chennai - 600113, acting through its Director Karthikeyan Subramanian under Board Resolution dated 10.01.2026, I give you the following notice.",
+    "para_1_agreement_terms": "Under the Master Software Development Agreement dated 14.03.2025, my client agreed to build your inventory and warehouse ERP module for Rs. 18,50,000/- plus 18% GST. Clause 4.2 required a 30% advance, which you paid, 40% on UAT sign-off and 30% within 15 days of production deployment.",
+    "para_2_client_performance": "My client completed testing on 22.07.2025. Your CTO signed the UAT Acceptance Certificate on 25.07.2025. The system went live on 18.09.2025 and you have used it across 12 warehouses since September 2025.",
+    "para_3_breach_and_loss": "You have paid neither invoice ACS/2025-26/089 dated 28.07.2025 for Rs. 8,73,200/- nor ACS/2025-26/114 dated 20.09.2025 for Rs. 6,54,900/-. Following reminders on 15.10.2025, 04.11.2025 and 12.12.2025, your Managing Director acknowledged the debt on 19.12.2025 and promised payment by 15.01.2026. That commitment remains unfulfilled.",
+    "para_4_legal_basis": "Your failure to pay breaches Clause 4.2. My client relies on Clause 7.1 for interest at 18% per annum on payments delayed beyond 15 days from invoice date.",
+    "para_5_demand": "Within 15 days of receipt, pay Rs. 15,28,100/- in principal, Rs. 1,18,450/- claimed as interest through 10.02.2026 and Rs. 25,000/- in notice charges. My client also claims interest during any ensuing proceedings.",
+    "para_6_consequences": "In default, my client reserves the right to invoke arbitration under Clause 14 or pursue commercial recovery before the Commercial Court in Chennai, as applicable.",
+    "office_record_and_signature": "Without prejudice to my client’s rights. A signed copy will be retained in my office.\nYours faithfully,\nA. Meera, Advocate"
+  }
+}

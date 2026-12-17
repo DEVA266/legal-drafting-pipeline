@@ -9,8 +9,8 @@ from typing import Any
 from .config import PipelineConfig
 
 DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
-DEFAULT_GROQ_MODEL = "qwen/qwen3.8-27b"
-GROQ_FALLBACK_MODELS = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b", "allam-2-7b"]
+DEFAULT_GROQ_MODEL = "openai/gpt-oss-120b"
+GROQ_FALLBACK_MODELS = [DEFAULT_GROQ_MODEL, "llama-3.3-70b-versatile"]
 
 
 def _strip_think_and_fences(text: str) -> str:
@@ -34,7 +34,7 @@ class LLMClient:
         user_prompt: str,
         *,
         json_mode: bool = False,
-        max_tokens: int = 850,
+        max_tokens: int = 4096,
     ) -> str:
         """Call the configured LLM provider, falling back to the alternate if available."""
         providers = [self.config.provider]
@@ -130,7 +130,7 @@ class LLMClient:
         user_prompt: str,
         *,
         json_mode: bool,
-        max_tokens: int = 850,
+        max_tokens: int = 4096,
     ) -> str:
         if not self.config.groq_api_key:
             raise RuntimeError("GROQ_API_KEY is not set.")
@@ -143,9 +143,7 @@ class LLMClient:
             if self.config.provider == "groq" and self.config.model
             else DEFAULT_GROQ_MODEL
         )
-        # Keep allam-2-7b out of strict JSON extraction if higher-quality models are available
-        pool = ["qwen/qwen3.8-27b", "openai/gpt-oss-120b"] if json_mode else GROQ_FALLBACK_MODELS
-        candidates = [primary] + [m for m in pool if m != primary]
+        candidates = [primary] + [m for m in GROQ_FALLBACK_MODELS if m != primary]
 
         last_err: Exception | None = None
         for round_idx in range(3):
@@ -153,6 +151,8 @@ class LLMClient:
             for model_name in candidates:
                 try:
                     extra: dict[str, Any] = {}
+                    if json_mode:
+                        extra["response_format"] = {"type": "json_object"}
                     toks = max_tokens
                     if "gpt-oss" in model_name:
                         extra["reasoning_effort"] = "low"

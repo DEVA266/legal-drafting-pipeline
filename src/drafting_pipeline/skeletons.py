@@ -127,7 +127,7 @@ def load_skeleton(
     return DocumentSkeleton(
         doc_type=str(data.get("doc_type", normalized)),
         display_name=str(data.get("display_name", normalized)),
-        variant=data.get("variant"),
+        variant=data.get("category") or data.get("variant"),
         applicable_statutes=[str(x) for x in data.get("applicable_statutes", [])],
         sections=sections,
         source_path=full_path,

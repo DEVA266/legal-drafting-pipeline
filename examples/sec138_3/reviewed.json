@@ -1,0 +1,51 @@
+{
+  "type": "sec138",
+  "sha256": "9b56bd29637ea2e0d952ec2c18119a28a2e8d7f3043a0c45b5136d08aeb60417",
+  "facts": {
+    "parties": [
+      "M/s Sri Balaji Agro Agencies, No. 14, Gandhi Market Road, Trichy - 620008, through R. Venkatesh, Managing Partner",
+      "M. Karthik, S/o K. Murugan, proprietor of M/s Karthik Modern Rice Mill, Survey No. 72/3, Thanjavur Main Road, Thuvakudi, Trichy - 620015, residing at No. 9, VOC Nagar, Ariyamangalam, Trichy - 620010"
+    ],
+    "doc_subtype": null,
+    "dates": [
+      "12.04.2018",
+      "10.09.2025",
+      "15.10.2025",
+      "17.10.2025",
+      "20.10.2025",
+      "28.11.2025",
+      "01.12.2025",
+      "02.12.2025",
+      "22.12.2025",
+      "24.12.2025",
+      "08.01.2026",
+      "09.01.2026",
+      "22.01.2026"
+    ],
+    "amounts": [
+      "Rs. 7,80,000"
+    ],
+    "cheques": [
+      "719044"
+    ],
+    "collection_branch": "Indian Bank, Cantonment Branch, Trichy",
+    "court": "Judicial Magistrate Court (Fast Track Court), Tiruchirappalli",
+    "filing_date": "22.01.2026"
+  },
+  "sections": {
+    "court_and_case_header": "IN THE COURT OF THE JUDICIAL MAGISTRATE COURT (FAST TRACK COURT), TIRUCHIRAPPALLI\nCriminal complaint No. ______ of 2026",
+    "memo_of_parties": "M/s Sri Balaji Agro Agencies, No. 14, Gandhi Market Road, Trichy - 620008, through R. Venkatesh, Managing Partner   … Complainant\nVersus\nM. Karthik, S/o K. Murugan, proprietor of M/s Karthik Modern Rice Mill, Survey No. 72/3, Thanjavur Main Road, Thuvakudi, Trichy - 620015, residing at No. 9, VOC Nagar, Ariyamangalam, Trichy - 620010   … Accused",
+    "complaint_heading_and_opening": "COMPLAINT UNDER SECTION 138 READ WITH SECTION 142 OF THE NEGOTIABLE INSTRUMENTS ACT, 1881\nThe complainant respectfully submits as follows.",
+    "para_1_standing_and_relationship": "The complainant is a registered partnership firm and the payee. Its Managing Partner R. Venkatesh is authorised to file this complaint and personally knows the transaction. The firm relies on the deed dated 12.04.2018 and Form A extract.",
+    "para_2_debt_and_cheque_issuance": "The accused received 250 quintals of Grade-A paddy and packaging bags on credit under invoice SBA/2025/619 dated 10.09.2025 and acknowledged delivery. In full discharge of the legally enforceable debt he issued cheque No. 719044 dated 15.10.2025 for Rs. 7,80,000/- on Canara Bank, Thuvakudi Branch, Trichy. The cheque sum is seven lakh eighty thousand rupees.",
+    "para_3_presentation_and_dishonour": "The cheque presented on 17.10.2025 was returned on 20.10.2025 marked “Exceeds Arrangement”. At the drawer’s request the firm presented it again within validity on 28.11.2025 through Indian Bank, Cantonment Branch, Trichy. The final memo dated 01.12.2025, received on 02.12.2025, recorded “Account Closed”. The collection account is DEMO003.",
+    "para_4_statutory_demand_notice": "Within 30 days of receiving that memo, counsel sent written notice to the business and residential addresses on 22.12.2025 by Speed Post AD, tracking No. ET618294012IN, demanding Rs. 7,80,000/- within 15 days. Delivery was recorded on 24.12.2025.",
+    "para_5_non_payment_and_cause_of_action": "The drawer neither replied nor paid by expiry of 15 days on 08.01.2026. The cause of action based on the second dishonour arose on 09.01.2026.",
+    "para_7_territorial_jurisdiction": "The complainant maintains the account used for collection at Indian Bank, Cantonment Branch, Trichy. That branch lies within this Court’s jurisdiction under Section 142(2)(a) of the Act.",
+    "para_8_limitation": "This complaint is presented on 22.01.2026, within one month of accrual of the cause of action under Section 142(1)(b).",
+    "para_9_presumptions_and_non_duplication": "The complainant relies on the presumptions under Sections 118 and 139 of the Act and confirms that no other complaint or proceeding has been filed on the same cheque.",
+    "prayer": "The complainant respectfully prays that this Court take cognizance, summon and try the accused, impose the punishment authorised by law upon conviction and award appropriate compensation to the complainant.",
+    "signature_and_counsel_block": "Tiruchirappalli, 22.01.2026\nR. Venkatesh for the complainant                         A. Meera, Counsel\nEnrolment DEMO/2026, 12, Example Road, Chennai",
+    "verification_affidavit": "IN THE COURT OF THE JUDICIAL MAGISTRATE COURT (FAST TRACK COURT), TIRUCHIRAPPALLI\nM/s Sri Balaji Agro Agencies v. M. Karthik\nI, R. Venkatesh, verify that the facts stated above are true to my personal knowledge and the records relied upon. Nothing material has been concealed.\nVerified at Tiruchirappalli on 22.01.2026.                           R. Venkatesh, Deponent"
+  }
+}

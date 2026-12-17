@@ -1,0 +1,49 @@
+{
+  "sec138": {
+    "ni138_01": {
+      "court_and_case_header": "Before the Judicial Magistrate at [place]. Complaint No. [registry number].",
+      "memo_of_parties": "[Firm], acting through its partner [name], Complainant, versus [drawer], Accused.",
+      "complaint_heading_and_opening": "Complaint under Section 138 read with Section 142 of the Negotiable Instruments Act, 1881. The complainant respectfully submits as follows.",
+      "para_1_standing_and_relationship": "The complainant is the payee. The accused purchased goods from the firm on credit.",
+      "para_2_debt_and_cheque_issuance": "In part payment of the enforceable invoice debt the drawer delivered cheque [number] dated [date] for [amount] on [bank and branch].",
+      "para_3_presentation_and_dishonour": "The payee lodged the cheque through its account at [branch]. The bank returned it unpaid for the reason recorded in the memo.",
+      "para_4_statutory_demand_notice": "By written notice dated [date], the payee required the drawer to pay the cheque amount. The postal record shows [service particulars].",
+      "para_5_non_payment_and_cause_of_action": "The drawer failed to pay within fifteen days of receipt. The cause of action accrued on [date].",
+      "para_7_territorial_jurisdiction": "The branch maintaining the account used for collection is within the limits of this Court.",
+      "prayer": "The complainant prays that this Court summon the accused, try the complaint and award compensation according to law."
+    },
+    "ni138_03": {
+      "memo_of_parties": "[Payee and address], Complainant against [drawer and service address], Accused.",
+      "para_1_standing_and_relationship": "The accused borrowed funds from the complainant, in whose favour the cheque was drawn.",
+      "para_2_debt_and_cheque_issuance": "To repay the legally enforceable loan the accused issued the following cheque in favour of the lender.",
+      "para_3_presentation_and_dishonour": "On presentation within validity, the cheque was dishonoured. The complainant received the return memo on [date] bearing the endorsement [reason].",
+      "para_4_statutory_demand_notice": "Within thirty days of learning of dishonour the complainant dispatched a demand for the cheque sum. Delivery is evidenced by [record].",
+      "para_5_non_payment_and_cause_of_action": "No payment followed service of the demand during the statutory period.",
+      "para_6_vicarious_liability_sec_141": "The company is the drawer. At the material time [person] was responsible for its business in the following capacity.",
+      "para_8_limitation": "The complaint is presented within one month from accrual of the cause of action.",
+      "para_9_presumptions_and_non_duplication": "The complainant relies on the statutory presumptions. [Confirm any parallel proceedings.]",
+      "signature_and_counsel_block": "[Place and date] — Complainant through counsel [signature].",
+      "verification_affidavit": "I verify the foregoing facts from my own knowledge and the records identified above. No material fact has been withheld."
+    }
+  },
+  "bail": {
+    "rba_01": {
+      "court_and_case_header": "Before the Court of Session at [place]. Regular bail application [number].",
+      "memo_of_parties_and_fir_particulars": "[Name and address], applicant in custody, versus the State through [police station], respondent. FIR [number and date] for [offences].",
+      "application_heading_and_opening": "Application for regular bail under Section 483 BNSS. The applicant respectfully seeks release pending trial.",
+      "para_1_applicant_and_custody_details": "Following arrest on [date] in the above crime, the applicant was remanded and remains confined at [prison].",
+      "para_2_prior_bail_history_and_antecedents": "This is the first application in this crime. The applicant discloses the following antecedents.",
+      "para_3_facts_and_grounds_for_bail": "The investigation has concluded and the final report is on file. The applicant relies on the following circumstances in support of release.",
+      "para_4_statutory_undertakings": "The applicant undertakes to attend as required, to refrain from similar offences and to abstain from interference with witnesses or evidence.",
+      "para_5_bond_and_surety_readiness": "The applicant is ready to execute the bond and provide sureties as directed.",
+      "prayer": "The applicant prays for release on regular bail in the above FIR on such conditions as this Court considers appropriate.",
+      "signature_and_counsel_block": "[Place and date]. Counsel for the applicant [signature].",
+      "verification_or_affidavit": "I verify the facts stated in this application and confirm full disclosure of my bail history."
+    },
+    "rba_03": {
+      "memo_of_parties_and_fir_particulars": "Crime [number] registered on [date] by [station]. Offences recorded in the FIR and any subsequent additions are set out below.",
+      "para_1_applicant_and_custody_details": "The applicant was arrested on [date]. The proceedings are pending before [trial court].",
+      "para_2_prior_bail_history_and_antecedents": "Earlier applications in this FIR were disposed of by the following orders. The particulars of any interim release and co-accused orders follow."
+    }
+  }
+}
